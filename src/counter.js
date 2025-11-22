@@ -2,7 +2,7 @@ export function setupCounter(element) {
   let counter = 0
   const setCounter = (count) => {
     counter = count
-    element.innerHTML = `count is this number: ${counter}`
+    element.innerHTML = `Boton de carlos: ${counter}`
   }
   element.addEventListener('click', () => setCounter(counter + 1))
   setCounter(0)
